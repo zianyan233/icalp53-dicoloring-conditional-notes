@@ -1,0 +1,27 @@
+{
+  "title": "Conditional approaches to the vertex-exponent question for 2-dicolorable digraphs",
+  "authors": [
+    {
+      "given-names": "Yuanhongde",
+      "family-names": "Wang",
+      "orcid": "https://orcid.org/0009-0002-0915-1481"
+    }
+  ],
+  "date": "2026-12-13",
+  "status": "research-note",
+  "version": "1.0.0",
+  "license": "MIT",
+  "pdf": "paper/main.pdf",
+  "tex": "paper/main.tex",
+  "abstract": "Research notes on the unnumbered ICALP 2026 Section 4 vertex-exponent problem. Conditional rounding, a ramp-LP extraction alternative, and block recovery under approximate low-dimensional structure are proved under explicit hypotheses. The arbitrary high-rank branch and the original problem remain unresolved.",
+  "verification": "Lean 4.33.1 conditional cores and exact Python checks. Not an end-to-end implementation or full solution.",
+  "aiDisclosure": "AI assistance was used in exploration, drafting and verification.",
+  "sourceVenue": "ICALP 2026",
+  "sourceUrl": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol374-icalp2026/LIPIcs.ICALP.2026.53/LIPIcs.ICALP.2026.53.pdf#page=19",
+  "problemSources": [
+    {
+      "label": "ICALP 2026, article 53, Section 4 · unnumbered vertex-exponent question",
+      "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol374-icalp2026/LIPIcs.ICALP.2026.53/LIPIcs.ICALP.2026.53.pdf#page=19"
+    }
+  ]
+}

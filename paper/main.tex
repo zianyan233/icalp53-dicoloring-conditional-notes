@@ -1,0 +1,20 @@
+\documentclass[10pt]{article}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{amsmath}
+\usepackage{hyperref}
+\title{Conditional approaches to the vertex-exponent question\\for 2-dicolorable digraphs}
+\author{Yuanhongde Wang \\ \href{https://orcid.org/0009-0002-0915-1481}{ORCID 0009-0002-0915-1481}}
+\date{13 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+This note records conditional arguments for improving the vertex-count exponent in the coloring of 2-dicolorable digraphs. It does not solve the unrestricted problem. A polynomial-size local-rank formulation yields an extraction alternative involving a quadratic obstruction; low-dimensional parts of such certificates can be searched without guessing all their directions simultaneously. Neither a structural theorem covering arbitrary obstructions nor an unconditional improved algorithm is obtained.
+\end{abstract}
+\section*{Source and target}
+Chalermsook, Gahlawat, Klingelhoefer, Newman, and Tang, \emph{Hardness and Approximation for Coloring Digraphs}, ICALP 2026, Article 53, Section 4, ask whether an efficient algorithm can color every promised 2-dicolorable $n$-vertex digraph with $O(n^{1/2-\epsilon})$ acyclic colors for some $\epsilon>0$. Their established bound is $2\sqrt n$. See \href{https://doi.org/10.4230/LIPIcs.ICALP.2026.53}{the original paper}. This is the unnumbered vertex-count question, distinct from the paper's numbered questions.
+\section*{What was attempted}
+Earlier notes derive conditional results from circulation and moment estimates. A short-cycle approach also gives a different restricted regime. These arguments require structure not known for arbitrary promised graphs. The later ramp formulation replaces an assumed favorable law by an alternative: obtain a useful extractable set, or obtain a quadratic obstruction. The final block argument can extract a useful threshold set under explicit local-dimension and mass hypotheses even when total rank alone is not small. It neither finds the required blocks for an arbitrary obstruction nor excludes such obstructions on general inputs. A barrier to these tests is not a counterexample to the coloring question.
+\section*{Verification boundary}
+The companion archive contains the exact hypotheses and proofs, Lean 4.33.1 core arguments, and independent finite Python checks. The last two stages formalize the finite ramp and quadratic inequalities and a conditional threshold-set extraction via relative $\ell_1$ recovery. The full complexity claims for the restricted procedures are given as written arguments; no complete solver implementation, uniform spectral bound, or unconditional exponent saving is machine-certified. All tests are supplementary to the proofs under the stated hypotheses.
+\paragraph{Disclosure.} AI assistance was used in mathematical exploration, drafting, formalization and checking. This is an independent research note, not a solution to the source's open question or a publication in ICALP.
+\end{document}
