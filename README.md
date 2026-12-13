@@ -1,5 +1,7 @@
 # Conditional approaches to the vertex-exponent question for 2-dicolorable digraphs
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25150068.svg)](https://doi.org/10.5281/zenodo.25150068)
+
 **Yuanhongde Wang** · [ORCID](https://orcid.org/0009-0002-0915-1481) · **Research note: original problem unresolved**
 
 [Summary PDF](paper/main.pdf) · [Ramp LP and obstruction](notes/SpreadTest-proof.md) · [Block recovery](notes/Patch-proof.md) · [Proof and verification archive](verification/conditional-v12.zip)
